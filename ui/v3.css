@@ -1,0 +1,12 @@
+.executive {min-height:0;background:none;color:#eaf1ff}
+.card,.chart,.personal-hours .panel,.personal-hours .kpi {
+  background:linear-gradient(142deg,#172443,#151a35 58%,#21183a);
+  border-color:#425588;
+  box-shadow:inset 0 1px #b1c6ff21,0 10px 25px #0307125e;
+}
+.card:hover,.chart:hover {border-color:#6a9fca}
+.card strong,.personal-hours .kpi strong {font-variant-numeric:tabular-nums}
+.executive #expanded {width:min(96vw,1450px);max-height:93vh}
+.executive #tip {pointer-events:none}
+.executive:fullscreen {overflow:auto;background:#080e20;padding:1rem}
+.view-actions {display:flex;justify-content:flex-end;margin-bottom:1rem}

@@ -1,0 +1,26 @@
+.stApp {
+  background: radial-gradient(70rem 45rem at 80% 0, #251951 0, transparent 70%),
+              radial-gradient(56rem 38rem at 20% 20%, #0d263d 0, transparent 65%), #060916;
+}
+[data-testid="stSidebar"] {
+  background: linear-gradient(170deg, #131c37, #070d20 75%);
+  border-right: 1px solid #2b385b;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  padding: .65rem .8rem; border: 1px solid #38466a; border-radius: .8rem;
+  width: 100%; background: #15213a; transition: border-color .18s ease, background .18s ease;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover,
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  border-color: #5ee2fd; background: linear-gradient(105deg,#1a4362,#322355);
+}
+.v3-header {
+  display:flex; align-items:center; gap:clamp(.65rem, 2vw, 1.35rem);
+  margin-bottom:1.3rem; padding:clamp(.8rem, 2vw, 1.4rem);
+  border:1px solid #5667a3; border-radius:1.05rem;
+  background:linear-gradient(118deg,#142a49 2%,#262246 66%,#1d1532);
+  box-shadow:0 .75rem 2.2rem #0007,inset 0 1px #a8d7ff35;
+}
+.v3-header img {width:clamp(2.7rem, 6vw, 4.25rem); height:auto; filter:drop-shadow(0 0 .8rem #5ee2fd55)}
+.v3-header p {margin:0; color:#a1deff;font-size:.76rem; letter-spacing:.12em}
+.v3-header h1 {margin:0; padding:0;font-size:clamp(1.25rem,3vw,2.65rem); color:#e8f2ff}
